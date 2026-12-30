@@ -43,7 +43,7 @@ Sou **Técnico em Eletrônica** (Fundação Liberato) e estudante de **Engenhari
 | **[SDPPA (MOSTRATEC)](https://github.com/TheKarthur/SDPPA-TCC)** | Python, OpenCV, TensorFlow | Software premiado (4º lugar MOSTRATEC 2023) para detecção de poluição plástica em ambientes aquáticos. |
 | **[Rankd](https://github.com/TheKarthur/rankd)** | React, TypeScript, Tailwind, Node.js | Plataforma web full-stack para criação e votação interativa de rankings com drag-and-drop. |
 | **[Corrida Maluca 2D](https://github.com/TheKarthur/RaylibGame)** | C, Raylib | Jogo de corrida 2D com IA usando pathfinding A\*, sistema de itens, mapas customizáveis e ranking. |
-| **[SnapPredict](https://snappredict.karthur.com.br/)** | React, TypeScript, PHP, MySQL | Plataforma SaaS de previsões sociais com sistema de votação e ranking. |
+| **[Simulador de Célula Fotovoltaica](https://github.com/TheKarthur/Simulador-de-Celula-fotovoltaica)** | JavaScript, HTML/CSS, ESP32 | Simulador web ([demo ao vivo](https://thekarthur.github.io/Simulador-de-Celula-fotovoltaica/)) de curvas I-V de painéis solares. |
 | **[Portfólio Pessoal](https://arthurpadilha.com)** | React, Tailwind, Vite | Meu site pessoal com blog e showcase de projetos. |
 
 ---
